@@ -403,7 +403,7 @@ var highlightConfusion = {
             // Combine all data from the three components into one row
             var trial_data = {
                 trial_number: CT + 1,
-                trial_id: current_text.id,
+                trial_id: current_text.description_id,
                 text_description: current_text.text,
                 gender_answer: current_text.gender_answer,
                 confidence: current_text.confidence,
